@@ -1,0 +1,2 @@
+- Private means that the source code is not open to the public to see.
+- Public means the source code is open to the public to see, allowing for more issues to come in and for people to help commit with the code
